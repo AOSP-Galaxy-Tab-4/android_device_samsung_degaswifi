@@ -107,7 +107,8 @@ BOARD_CHARGING_MODE_BOOTING_LPM := /sys/class/power_supply/battery/batt_lp_charg
 PRODUCT_PREBUILT_WEBVIEWCHROMIUM := yes
 
 # CM/Lineage/AOSP hardware class (custom)
-BOARD_HARDWARE_CLASS := device/samsung/degaswifi/aosphw
+# BOARD_HARDWARE_CLASS disabled for LineageOS 15.1 bringup (14.1 CMHW classes conflict)
+# BOARD_HARDWARE_CLASS := device/samsung/degaswifi/aosphw
 
 # Graphics
 BOARD_HAVE_PIXEL_FORMAT_INFO := true
