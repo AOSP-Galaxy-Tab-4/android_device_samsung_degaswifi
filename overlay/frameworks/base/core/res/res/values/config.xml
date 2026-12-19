@@ -216,5 +216,7 @@ i9300 has no keyboard so all values are zero.
     <integer name="config_multiuserMaximumUsers">2</integer>
 
     <!-- Disable false-touch classifier on degaswifi. -->
+    <!-- 14.1-only overlay removed for 15.1 bringup
     <bool name="config_HICEnabledDefault">false</bool>
+    -->
 </resources>
