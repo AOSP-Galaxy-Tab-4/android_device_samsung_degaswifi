@@ -56,6 +56,9 @@ TARGET_KERNEL_SOURCE := kernel/samsung/degaswifi
 TARGET_KERNEL_CONFIG := pxa1088_degaswifi_defconfig
 KERNEL_TOOLCHAIN := $(ANDROID_BUILD_TOP)/prebuilts/gcc/linux-x86/arm/arm-eabi-4.8/bin
 TARGET_KERNEL_CROSS_COMPILE_PREFIX := arm-eabi-
+# LineageOS 15.1 kernel build requirements
+BOARD_KERNEL_IMAGE_NAME := zImage
+TARGET_KERNEL_ARCH := arm
 
 # Samsung's libacm blob uses MD5 symbols without declaring libcrypto.so.
 # Load libcrypto only when the linker loads that exact legacy blob.
