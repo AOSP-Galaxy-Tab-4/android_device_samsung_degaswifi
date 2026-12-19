@@ -163,8 +163,9 @@ BOARD_SEPOLICY_VERS := 25.0
 # Temporary PXA1088 bring-up: disable ADB authentication
 # Development builds only
 ifeq ($(TARGET_BUILD_VARIANT),userdebug)
-ADDITIONAL_DEFAULT_PROPERTIES := $(filter-out ro.adb.secure=%,$(ADDITIONAL_DEFAULT_PROPERTIES))
-ADDITIONAL_DEFAULT_PROPERTIES += ro.adb.secure=0
+# Disabled for LineageOS 15.1 bringup (ADDITIONAL_DEFAULT_PROPERTIES disallowed here)
+#ADDITIONAL_DEFAULT_PROPERTIES := $(filter-out ro.adb.secure=%,$(ADDITIONAL_DEFAULT_PROPERTIES))
+#ADDITIONAL_DEFAULT_PROPERTIES += ro.adb.secure=0
 endif
 
 # Wi-Fi (align with sd8887 kernel modules)
