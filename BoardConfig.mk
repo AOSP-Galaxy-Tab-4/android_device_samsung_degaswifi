@@ -161,7 +161,7 @@ BOARD_USES_LEGACY_MMAP := true
 #     device/samsung/degaswifi/sepolicy-custom
 # SELINUX_FC := device/samsung/degaswifi/sepolicy/file_contexts
 SELINUX_IGNORE_NEVERALLOWS := true
-BOARD_SEPOLICY_VERS := 25.0
+# BOARD_SEPOLICY_VERS removed for 15.1 bringup (use platform default)
 
 # Temporary PXA1088 bring-up: disable ADB authentication
 # Development builds only
