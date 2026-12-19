@@ -10,14 +10,15 @@ LOCAL_CFLAGS := -Wall -Wextra -Werror
 LOCAL_MODULE_TAGS := optional
 include $(BUILD_EXECUTABLE)
 
-include $(CLEAR_VARS)
-LOCAL_MODULE := degas_media_probe
-LOCAL_SRC_FILES := media_probe.cpp
-LOCAL_SHARED_LIBRARIES := libmedia libstagefright libbinder libutils libcutils liblog libm
-LOCAL_C_INCLUDES := frameworks/native/include/media/openmax
-LOCAL_CFLAGS := -Wall -Wextra -Werror
-LOCAL_MODULE_TAGS := optional
-include $(BUILD_EXECUTABLE)
+# Disabled for LineageOS 15.1 bringup (OMX/IOMX API changed in 8.1)
+# include $(CLEAR_VARS)
+# LOCAL_MODULE := degas_media_probe
+# LOCAL_SRC_FILES := media_probe.cpp
+# LOCAL_SHARED_LIBRARIES := libmedia libstagefright libbinder libutils libcutils liblog libm
+# LOCAL_C_INCLUDES := frameworks/native/include/media/openmax
+# LOCAL_CFLAGS := -Wall -Wextra -Werror
+# LOCAL_MODULE_TAGS := optional
+# include $(BUILD_EXECUTABLE)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := degas_egl_probe
