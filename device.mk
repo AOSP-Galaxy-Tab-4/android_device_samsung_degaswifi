@@ -45,7 +45,6 @@ PRODUCT_PACKAGES += \
 
 # Boot animation
 PRODUCT_COPY_FILES += \
-    device/samsung/degaswifi/bootanimation/bootanimation.zip:system/media/bootanimation.zip
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += device/samsung/degaswifi/overlay
