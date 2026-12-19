@@ -148,8 +148,8 @@ TARGET_USE_CUSTOM_LUN_FILE_PATH := "/sys/class/android_usb/f_mass_storage/lun%d/
 BOARD_USES_LEGACY_MMAP := true
 
 # SELinux
-include vendor/cm/build/core/config.mk
-include vendor/cm/sepolicy/sepolicy.mk
+# include vendor/cm/build/core/config.mk  # 14.1; 15.1 uses lineage vendor
+# include vendor/cm/sepolicy/sepolicy.mk  # 14.1; handled by lineage 15.1 build
 
 BOARD_SEPOLICY_DIRS += \
     device/samsung/degaswifi/sepolicy
