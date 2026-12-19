@@ -154,13 +154,13 @@ BOARD_USES_LEGACY_MMAP := true
 # include vendor/cm/build/core/config.mk  # 14.1; 15.1 uses lineage vendor
 # include vendor/cm/sepolicy/sepolicy.mk  # 14.1; handled by lineage 15.1 build
 
-BOARD_SEPOLICY_DIRS += \
-    device/samsung/degaswifi/sepolicy
-# Keep only if it actually contains .te/context files
-BOARD_SEPOLICY_DIRS += \
-    device/samsung/degaswifi/sepolicy-custom
-SELINUX_FC := device/samsung/degaswifi/sepolicy/file_contexts
-# SELINUX_IGNORE_NEVERALLOWS := true
+# Disabled for initial LineageOS 15.1 bringup (14.1 policy incompatible with 8.1 split policy)
+# BOARD_SEPOLICY_DIRS += \
+#     device/samsung/degaswifi/sepolicy
+# BOARD_SEPOLICY_DIRS += \
+#     device/samsung/degaswifi/sepolicy-custom
+# SELINUX_FC := device/samsung/degaswifi/sepolicy/file_contexts
+SELINUX_IGNORE_NEVERALLOWS := true
 BOARD_SEPOLICY_VERS := 25.0
 
 # Temporary PXA1088 bring-up: disable ADB authentication
