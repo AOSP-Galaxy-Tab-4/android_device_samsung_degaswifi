@@ -1,4 +1,4 @@
-# Singularity Recovery partition map for Samsung SM-T230NU.
+# TWRP partition map for Samsung SM-T230NU.
 /efs          ext4  /dev/block/mmcblk0p4   flags=backup=1;display="EFS"
 /recovery     emmc  /dev/block/mmcblk0p9   flags=backup=1
 /boot         emmc  /dev/block/mmcblk0p10  flags=backup=1

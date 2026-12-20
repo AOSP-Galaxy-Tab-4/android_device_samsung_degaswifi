@@ -43,7 +43,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     MarvellWirelessDaemon
 
-# Singularity Galaxy Tab 4 boot animation
+# Boot animation
 PRODUCT_COPY_FILES += \
     device/samsung/degaswifi/bootanimation/bootanimation.zip:system/media/bootanimation.zip
 

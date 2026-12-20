@@ -134,7 +134,7 @@ SINGULARITY_RECOVERY := true
 ifeq ($(WITH_TWRP),true)
 TARGET_RECOVERY_FSTAB := device/samsung/degaswifi/recovery.twrp.fstab
 TW_THEME := portrait_hdpi
-TW_DEVICE_VERSION := Singularity-SM-T230-SM-T230NU
+TW_DEVICE_VERSION := SM-T230-SM-T230NU
 TW_HAS_DOWNLOAD_MODE := true
 TW_EXCLUDE_MTP := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
