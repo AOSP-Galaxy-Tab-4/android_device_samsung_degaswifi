@@ -4,3 +4,6 @@
 ro.zygote.disable_gl_preload=true
 ro.opengles.version = 131072
 ro.sf.lcd_density=213
+
+# Sdcardfs
+ro.sys.sdcardfs=true
